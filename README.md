@@ -2,6 +2,10 @@
 
 Orijinal **Icy Tower (v1.3 / v1.4)**'ın 1'e 1 fiziğiyle geliştirilmiş, modern ve canlı HD grafiklere sahip, **Wi-Fi / Hotspot Oda Kurmalı Canlı Split-Screen** Android oyunu.
 
+## Android APK İndir (v1.0.0)
+- **Direkt İndir:** [IcyTowerDuo-v1.0.apk](https://github.com/Unhindered/icy-tower-duo/raw/v1.0.0/release/IcyTowerDuo-v1.0.apk) (73 KB, Android 8.0–15, imzalı)
+- **Kurulum:** APK dosyasını her iki Android telefona indirin, dokunup *Bilinmeyen kaynaklardan kurulum* iznini onaylayarak kurun.
+
 ## Özellikler
 - **1'e 1 Orijinal Icy Tower Fiziği (60 Hz sabit adım)**:
   - Yatay hız arttıkça zıplama yüksekliği artar (durarak 1 kat, koşarak 2–3 kat, duvar sekmesi zinciriyle maksimum 5 kat).

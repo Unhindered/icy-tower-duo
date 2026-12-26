@@ -4,6 +4,7 @@ dist/
 *.jks
 *.keystore
 *.apk
+!release/*.apk
 *.idsig
 .gradle/
 .idea/
