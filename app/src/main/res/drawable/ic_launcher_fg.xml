@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Icy platforms -->
+    <path android:fillColor="#38BDF8" android:pathData="M24,74h38v8h-38z" />
+    <path android:fillColor="#E0F2FE" android:pathData="M24,74h38v3h-38z" />
+    <path android:fillColor="#F472B6" android:pathData="M46,56h38v8h-38z" />
+    <path android:fillColor="#FCE7F3" android:pathData="M46,56h38v3h-38z" />
+    <path android:fillColor="#34D399" android:pathData="M28,38h32v7h-32z" />
+    <path android:fillColor="#D1FAE5" android:pathData="M28,38h32v2.5h-32z" />
+
+    <!-- Two leaping duo characters (cyan & pink) -->
+    <path android:fillColor="#22C55E" android:pathData="M34,47a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <path android:fillColor="#38BDF8" android:pathData="M35,38c0,-5 12,-5 12,0l2,3h-16z" />
+
+    <path android:fillColor="#EC4899" android:pathData="M58,34a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <path android:fillColor="#FDE047" android:pathData="M59,25c0,-5 12,-5 12,0l2,3h-16z" />
+
+    <!-- Sparkle star -->
+    <path android:fillColor="#FDE047" android:pathData="M52,26l1.8,-4.5l1.8,4.5l4.5,1.8l-4.5,1.8l-1.8,4.5l-1.8,-4.5l-4.5,-1.8z" />
+</vector>

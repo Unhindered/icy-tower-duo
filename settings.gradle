@@ -1,0 +1,2 @@
+rootProject.name = "IcyTowerDuo"
+include ':app'
